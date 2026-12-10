@@ -27,6 +27,7 @@ in the C programming language.
 | 4-binary_tree_is_leaf.c | Checks if a node is a leaf |
 | 5-binary_tree_is_root.c | Checks if a node is a root |
 | 6-binary_tree_preorder.c | Traverses a binary tree using pre-order traversal |
+| 7-binary_tree_inorder.c | Traverses a binary tree using in-order traversal |
 
 ## Compilation
 
