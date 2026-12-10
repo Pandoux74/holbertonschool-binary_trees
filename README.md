@@ -1,0 +1,33 @@
+
+# Binary Trees
+
+## Description
+
+This project introduces binary trees and their implementation
+in the C programming language.
+
+## Learning Objectives
+
+- Understand what a binary tree is
+- Understand the difference between a binary tree and a BST
+- Understand the concepts of depth, height and size
+- Understand binary tree traversal methods
+- Create and manipulate binary tree nodes
+- Manage dynamic memory allocation
+
+## Files
+
+| File | Description |
+| --- | --- |
+| binary_trees.h | Header file containing structures and prototypes |
+| 0-binary_tree_node.c | Creates a new binary tree node |
+
+## Compilation
+
+The project is compiled using GCC with the following flags:
+
+gcc -Wall -Wextra -Werror -pedantic -std=gnu89
+
+## Author
+
+Océane Marcellin - Holberton School
