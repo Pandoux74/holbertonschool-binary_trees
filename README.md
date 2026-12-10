@@ -30,6 +30,7 @@ in the C programming language.
 | 7-binary_tree_inorder.c | Traverses a binary tree using in-order traversal |
 | 8-binary_tree_postorder.c | Traverses a binary tree using post-order traversal |
 | 9-binary_tree_height.c | Measures the height of a binary tree |
+| 10-binary_tree_depth.c | Measures the depth of a node in a binary tree |
 
 ## Compilation
 
