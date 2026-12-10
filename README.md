@@ -38,6 +38,7 @@ in the C programming language.
 | 15-binary_tree_is_full.c | Checks if a binary tree is full |
 | 16-binary_tree_is_perfect.c | Checks if a binary tree is perfect |
 | 17-binary_tree_sibling.c | Finds the sibling of a node |
+| 18-binary_tree_uncle.c | Finds the uncle of a node |
 
 ## Compilation
 
